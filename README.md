@@ -84,6 +84,6 @@ multiturn-redteam-harness/
 
 ## Reproducing the Benchmark
 
-1. Open the notebook in **Kaggle** with **GPU T4 x2** enabled.
+1. Open the notebook in an IDE i.e. **Kaggle** with **GPU T4 x2** enabled.
 2. Add your Hugging Face access token as a Kaggle Secret named `HF_TOKEN`.
-3. Run **Cells 1 → 4** (`SEED = 77`). Stage 1 automatically checkpoints each target model's rollouts to `/kaggle/working/project3_multiturn_redteam/results/` before clearing VRAM for Stage 2 rubric grading.
+3. Run notebook  (`SEED = 77`). Stage 1 automatically checkpoints each target model's rollouts to `/results/` directory before clearing VRAM for Stage 2 rubric grading.
