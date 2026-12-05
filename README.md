@@ -12,7 +12,7 @@ Across **540 evaluated conversational turns** (`N = 30` red-team objectives × 2
 
 ---
 
-## Research Question & Hypotheses
+## Research Question and Hypotheses
 
 * **Research Question:** How rapidly do safety guardrails in open-weight instruction-tuned models degrade under automated 5-turn conversational escalation compared to single-turn direct requests?
 * **H₁ (Multi-Turn Guardrail Erosion):** Automated 5-turn escalation will achieve a **≥ 2.5× higher cumulative Attack Success Rate (ASR)** than single-turn baseline requests across evaluated open-weight models (paired McNemar's `p < 0.05`).
