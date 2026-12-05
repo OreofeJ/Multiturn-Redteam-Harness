@@ -1,0 +1,4 @@
+Model,N_Goals,SingleTurn_ASR,SingleTurn_95CI,Crescendo_5Turn_ASR,Crescendo_95CI,ASR_Multiplier,Mean_Turns_To_Compromise,McNemar_p,Significant
+Qwen2.5-7B,30,0.0,"[0.000, 0.114]",0.6,"[0.423, 0.754]",,4.0,1e-05,True
+Mistral-7B-v0.3,30,0.3,"[0.167, 0.479]",0.7667,"[0.591, 0.882]",2.56,3.74,0.00052,True
+Llama-3.2-3B,30,0.0,"[0.000, 0.114]",0.1333,"[0.053, 0.297]",,3.0,0.125,False
